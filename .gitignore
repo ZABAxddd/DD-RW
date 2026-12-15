@@ -178,8 +178,9 @@ pyrightconfig.json
 ### Renpy ###
 # Don't track content of these folders #
 ########################################
-cache/
-saves/
+/cache/
+/saves/
+/PRTT/
 
 
 # Compiled source #
@@ -213,3 +214,6 @@ game/saves/*
 
 cache/py3analysis.rpyb
 saves/_reload-2-LT1.save
+game/PRTT/*
+game/PRTT/
+PRTT.b0.11.0-windows-x86_64.zip

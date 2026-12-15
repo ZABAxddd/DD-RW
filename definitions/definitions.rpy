@@ -289,6 +289,7 @@ image bg escenario_festival = Transform("mod_assets/images/escenario_festival.pn
 image bg escenario_festival_vasio = Transform("mod_assets/images/escenario_festival_vasio.png", size=(1280, 720))
 image bg cancha = Transform("mod_assets/images/cancha.jpg", size=(1280, 720))
 image bg club_nightmare = "mod_assets/images/club_nightmare.png"
+image bg bedroom_pc = Transform("mod_assets/images/bedroom_pc.png", size=(1280, 720))
 
 
 #### Sprites MOD #########
@@ -611,6 +612,11 @@ image sayori 4bv = im.Composite((960, 960), (0, 0), "sayori/2bl.png", (0, 0), "s
 image sayori 4bw = im.Composite((960, 960), (0, 0), "sayori/2bl.png", (0, 0), "sayori/2br.png", (0, 0), "sayori/w.png")
 image sayori 4bx = im.Composite((960, 960), (0, 0), "sayori/2bl.png", (0, 0), "sayori/2br.png", (0, 0), "sayori/x.png")
 image sayori 4by = im.Composite((960, 960), (0, 0), "sayori/2bl.png", (0, 0), "sayori/2br.png", (0, 0), "sayori/y.png")
+
+image sayori 5ba = im.Composite((960, 960), (0, 0), "mod_assets/sprites/sayori/3a.png")
+image sayori 5bb = im.Composite((960, 960), (0, 0), "mod_assets/sprites/sayori/3b.png")
+image sayori 5bc = im.Composite((960, 960), (0, 0), "mod_assets/sprites/sayori/3c.png")
+image sayori 5bd = im.Composite((960, 960), (0, 0), "mod_assets/sprites/sayori/3d.png")
 
 # This image shows a glitched Sayori sprite during Act 2.
 image sayori glitch:
