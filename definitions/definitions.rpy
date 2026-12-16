@@ -278,6 +278,7 @@ image bg kitchen = "bg/kitchen.png" # MC's Kitchen BG
 
 image bg living = "mod_assets/images/living.png"
 image bg park = "mod_assets/images/park.jpg"
+image bg sidestreet2 = "mod_assets/images/sidestreet2.png"
 image bg sayori_bedroom_window = "mod_assets/images/sayori_bedroom_window.png"
 image bg corridor_nightmare = "mod_assets/images/corridor_nightmare.png"
 image bg corridor_festival = Transform("mod_assets/images/corridor_festival.png", size=(1280, 720))
